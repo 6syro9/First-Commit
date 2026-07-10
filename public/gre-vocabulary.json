@@ -1,0 +1,2002 @@
+[
+  {
+    "word": "aberration",
+    "pronunciation": "ab-uh-RAY-shun",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "something unusual",
+    "greDefinition": "a departure from what is normal or expected",
+    "examples": [
+      "The low score was an aberration for her.",
+      "A warm week in January felt like an aberration."
+    ],
+    "synonyms": [
+      "anomaly",
+      "deviation"
+    ],
+    "antonyms": [
+      "norm",
+      "standard"
+    ],
+    "mnemonic": "Think \u201cerror in the pattern.\u201d"
+  },
+  {
+    "word": "abate",
+    "pronunciation": "uh-BAYT",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "to become less intense",
+    "greDefinition": "to reduce in force, amount, or degree",
+    "examples": [
+      "The storm began to abate after midnight.",
+      "His anxiety abated after practice."
+    ],
+    "synonyms": [
+      "subside",
+      "diminish"
+    ],
+    "antonyms": [
+      "intensify",
+      "increase"
+    ],
+    "mnemonic": "A baited hook calms when the fish stops fighting."
+  },
+  {
+    "word": "abstain",
+    "pronunciation": "ab-STAYN",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "to hold back from doing something",
+    "greDefinition": "to voluntarily refrain from an action or indulgence",
+    "examples": [
+      "She abstained from voting.",
+      "Athletes often abstain from junk food."
+    ],
+    "synonyms": [
+      "refrain",
+      "forgo"
+    ],
+    "antonyms": [
+      "indulge",
+      "partake"
+    ],
+    "mnemonic": "Stay away = ab-stain."
+  },
+  {
+    "word": "admonish",
+    "pronunciation": "ad-MON-ish",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "to warn or scold",
+    "greDefinition": "to caution or reprimand firmly",
+    "examples": [
+      "The coach admonished the team for sloppy play.",
+      "The sign admonished visitors not to feed wildlife."
+    ],
+    "synonyms": [
+      "reprimand",
+      "caution"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "mnemonic": "A monitor warns you."
+  },
+  {
+    "word": "austere",
+    "pronunciation": "aw-STEER",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "plain and strict",
+    "greDefinition": "severe in manner or extremely simple in style",
+    "examples": [
+      "The room had austere furniture.",
+      "His austere tone ended the debate."
+    ],
+    "synonyms": [
+      "severe",
+      "plain"
+    ],
+    "antonyms": [
+      "ornate",
+      "lavish"
+    ],
+    "mnemonic": "A steer in a bare field: no luxury."
+  },
+  {
+    "word": "acerbic",
+    "pronunciation": "a-c-e-r-b-i-c",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning acerbic",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe acerbic in academic or analytical contexts.",
+    "examples": [
+      "The professor used acerbic in a precise argument.",
+      "Her essay made the idea of acerbic easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect acerbic to a vivid image and review it aloud."
+  },
+  {
+    "word": "acumen",
+    "pronunciation": "a-c-u-m-e-n",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning acumen",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe acumen in academic or analytical contexts.",
+    "examples": [
+      "The professor used acumen in a precise argument.",
+      "Her essay made the idea of acumen easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect acumen to a vivid image and review it aloud."
+  },
+  {
+    "word": "alacrity",
+    "pronunciation": "a-l-a-c-r-i-t-y",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning alacrity",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe alacrity in academic or analytical contexts.",
+    "examples": [
+      "The professor used alacrity in a precise argument.",
+      "Her essay made the idea of alacrity easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect alacrity to a vivid image and review it aloud."
+  },
+  {
+    "word": "ambivalent",
+    "pronunciation": "a-m-b-i-v-a-l-e-n-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning ambivalent",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ambivalent in academic or analytical contexts.",
+    "examples": [
+      "The professor used ambivalent in a precise argument.",
+      "Her essay made the idea of ambivalent easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ambivalent to a vivid image and review it aloud."
+  },
+  {
+    "word": "ameliorate",
+    "pronunciation": "a-m-e-l-i-o-r-a-t-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning ameliorate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ameliorate in academic or analytical contexts.",
+    "examples": [
+      "The professor used ameliorate in a precise argument.",
+      "Her essay made the idea of ameliorate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ameliorate to a vivid image and review it aloud."
+  },
+  {
+    "word": "anachronism",
+    "pronunciation": "a-n-a-c-h-r-o-n-i-",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning anachronism",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe anachronism in academic or analytical contexts.",
+    "examples": [
+      "The professor used anachronism in a precise argument.",
+      "Her essay made the idea of anachronism easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect anachronism to a vivid image and review it aloud."
+  },
+  {
+    "word": "anodyne",
+    "pronunciation": "a-n-o-d-y-n-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning anodyne",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe anodyne in academic or analytical contexts.",
+    "examples": [
+      "The professor used anodyne in a precise argument.",
+      "Her essay made the idea of anodyne easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect anodyne to a vivid image and review it aloud."
+  },
+  {
+    "word": "antipathy",
+    "pronunciation": "a-n-t-i-p-a-t-h-y",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning antipathy",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe antipathy in academic or analytical contexts.",
+    "examples": [
+      "The professor used antipathy in a precise argument.",
+      "Her essay made the idea of antipathy easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect antipathy to a vivid image and review it aloud."
+  },
+  {
+    "word": "apathy",
+    "pronunciation": "a-p-a-t-h-y",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning apathy",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe apathy in academic or analytical contexts.",
+    "examples": [
+      "The professor used apathy in a precise argument.",
+      "Her essay made the idea of apathy easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect apathy to a vivid image and review it aloud."
+  },
+  {
+    "word": "appease",
+    "pronunciation": "a-p-p-e-a-s-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning appease",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe appease in academic or analytical contexts.",
+    "examples": [
+      "The professor used appease in a precise argument.",
+      "Her essay made the idea of appease easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect appease to a vivid image and review it aloud."
+  },
+  {
+    "word": "arbitrary",
+    "pronunciation": "a-r-b-i-t-r-a-r-y",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning arbitrary",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe arbitrary in academic or analytical contexts.",
+    "examples": [
+      "The professor used arbitrary in a precise argument.",
+      "Her essay made the idea of arbitrary easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect arbitrary to a vivid image and review it aloud."
+  },
+  {
+    "word": "arcane",
+    "pronunciation": "a-r-c-a-n-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning arcane",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe arcane in academic or analytical contexts.",
+    "examples": [
+      "The professor used arcane in a precise argument.",
+      "Her essay made the idea of arcane easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect arcane to a vivid image and review it aloud."
+  },
+  {
+    "word": "arduous",
+    "pronunciation": "a-r-d-u-o-u-s",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning arduous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe arduous in academic or analytical contexts.",
+    "examples": [
+      "The professor used arduous in a precise argument.",
+      "Her essay made the idea of arduous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect arduous to a vivid image and review it aloud."
+  },
+  {
+    "word": "articulate",
+    "pronunciation": "a-r-t-i-c-u-l-a-t-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning articulate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe articulate in academic or analytical contexts.",
+    "examples": [
+      "The professor used articulate in a precise argument.",
+      "Her essay made the idea of articulate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect articulate to a vivid image and review it aloud."
+  },
+  {
+    "word": "ascetic",
+    "pronunciation": "a-s-c-e-t-i-c",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning ascetic",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ascetic in academic or analytical contexts.",
+    "examples": [
+      "The professor used ascetic in a precise argument.",
+      "Her essay made the idea of ascetic easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ascetic to a vivid image and review it aloud."
+  },
+  {
+    "word": "assiduous",
+    "pronunciation": "a-s-s-i-d-u-o-u-s",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning assiduous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe assiduous in academic or analytical contexts.",
+    "examples": [
+      "The professor used assiduous in a precise argument.",
+      "Her essay made the idea of assiduous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect assiduous to a vivid image and review it aloud."
+  },
+  {
+    "word": "assuage",
+    "pronunciation": "a-s-s-u-a-g-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning assuage",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe assuage in academic or analytical contexts.",
+    "examples": [
+      "The professor used assuage in a precise argument.",
+      "Her essay made the idea of assuage easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect assuage to a vivid image and review it aloud."
+  },
+  {
+    "word": "attenuate",
+    "pronunciation": "a-t-t-e-n-u-a-t-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning attenuate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe attenuate in academic or analytical contexts.",
+    "examples": [
+      "The professor used attenuate in a precise argument.",
+      "Her essay made the idea of attenuate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect attenuate to a vivid image and review it aloud."
+  },
+  {
+    "word": "audacious",
+    "pronunciation": "a-u-d-a-c-i-o-u-s",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning audacious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe audacious in academic or analytical contexts.",
+    "examples": [
+      "The professor used audacious in a precise argument.",
+      "Her essay made the idea of audacious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect audacious to a vivid image and review it aloud."
+  },
+  {
+    "word": "banal",
+    "pronunciation": "b-a-n-a-l",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning banal",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe banal in academic or analytical contexts.",
+    "examples": [
+      "The professor used banal in a precise argument.",
+      "Her essay made the idea of banal easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect banal to a vivid image and review it aloud."
+  },
+  {
+    "word": "belie",
+    "pronunciation": "b-e-l-i-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning belie",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe belie in academic or analytical contexts.",
+    "examples": [
+      "The professor used belie in a precise argument.",
+      "Her essay made the idea of belie easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect belie to a vivid image and review it aloud."
+  },
+  {
+    "word": "bolster",
+    "pronunciation": "b-o-l-s-t-e-r",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning bolster",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe bolster in academic or analytical contexts.",
+    "examples": [
+      "The professor used bolster in a precise argument.",
+      "Her essay made the idea of bolster easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect bolster to a vivid image and review it aloud."
+  },
+  {
+    "word": "bucolic",
+    "pronunciation": "b-u-c-o-l-i-c",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning bucolic",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe bucolic in academic or analytical contexts.",
+    "examples": [
+      "The professor used bucolic in a precise argument.",
+      "Her essay made the idea of bucolic easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect bucolic to a vivid image and review it aloud."
+  },
+  {
+    "word": "burgeon",
+    "pronunciation": "b-u-r-g-e-o-n",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning burgeon",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe burgeon in academic or analytical contexts.",
+    "examples": [
+      "The professor used burgeon in a precise argument.",
+      "Her essay made the idea of burgeon easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect burgeon to a vivid image and review it aloud."
+  },
+  {
+    "word": "capricious",
+    "pronunciation": "c-a-p-r-i-c-i-o-u-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning capricious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe capricious in academic or analytical contexts.",
+    "examples": [
+      "The professor used capricious in a precise argument.",
+      "Her essay made the idea of capricious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect capricious to a vivid image and review it aloud."
+  },
+  {
+    "word": "castigate",
+    "pronunciation": "c-a-s-t-i-g-a-t-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning castigate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe castigate in academic or analytical contexts.",
+    "examples": [
+      "The professor used castigate in a precise argument.",
+      "Her essay made the idea of castigate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect castigate to a vivid image and review it aloud."
+  },
+  {
+    "word": "censure",
+    "pronunciation": "c-e-n-s-u-r-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning censure",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe censure in academic or analytical contexts.",
+    "examples": [
+      "The professor used censure in a precise argument.",
+      "Her essay made the idea of censure easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect censure to a vivid image and review it aloud."
+  },
+  {
+    "word": "clandestine",
+    "pronunciation": "c-l-a-n-d-e-s-t-i-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning clandestine",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe clandestine in academic or analytical contexts.",
+    "examples": [
+      "The professor used clandestine in a precise argument.",
+      "Her essay made the idea of clandestine easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect clandestine to a vivid image and review it aloud."
+  },
+  {
+    "word": "coalesce",
+    "pronunciation": "c-o-a-l-e-s-c-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning coalesce",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe coalesce in academic or analytical contexts.",
+    "examples": [
+      "The professor used coalesce in a precise argument.",
+      "Her essay made the idea of coalesce easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect coalesce to a vivid image and review it aloud."
+  },
+  {
+    "word": "conflagration",
+    "pronunciation": "c-o-n-f-l-a-g-r-a-",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning conflagration",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe conflagration in academic or analytical contexts.",
+    "examples": [
+      "The professor used conflagration in a precise argument.",
+      "Her essay made the idea of conflagration easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect conflagration to a vivid image and review it aloud."
+  },
+  {
+    "word": "connoisseur",
+    "pronunciation": "c-o-n-n-o-i-s-s-e-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning connoisseur",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe connoisseur in academic or analytical contexts.",
+    "examples": [
+      "The professor used connoisseur in a precise argument.",
+      "Her essay made the idea of connoisseur easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect connoisseur to a vivid image and review it aloud."
+  },
+  {
+    "word": "contentious",
+    "pronunciation": "c-o-n-t-e-n-t-i-o-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning contentious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe contentious in academic or analytical contexts.",
+    "examples": [
+      "The professor used contentious in a precise argument.",
+      "Her essay made the idea of contentious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect contentious to a vivid image and review it aloud."
+  },
+  {
+    "word": "contrite",
+    "pronunciation": "c-o-n-t-r-i-t-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning contrite",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe contrite in academic or analytical contexts.",
+    "examples": [
+      "The professor used contrite in a precise argument.",
+      "Her essay made the idea of contrite easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect contrite to a vivid image and review it aloud."
+  },
+  {
+    "word": "copious",
+    "pronunciation": "c-o-p-i-o-u-s",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning copious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe copious in academic or analytical contexts.",
+    "examples": [
+      "The professor used copious in a precise argument.",
+      "Her essay made the idea of copious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect copious to a vivid image and review it aloud."
+  },
+  {
+    "word": "corroborate",
+    "pronunciation": "c-o-r-r-o-b-o-r-a-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning corroborate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe corroborate in academic or analytical contexts.",
+    "examples": [
+      "The professor used corroborate in a precise argument.",
+      "Her essay made the idea of corroborate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect corroborate to a vivid image and review it aloud."
+  },
+  {
+    "word": "credulous",
+    "pronunciation": "c-r-e-d-u-l-o-u-s",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning credulous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe credulous in academic or analytical contexts.",
+    "examples": [
+      "The professor used credulous in a precise argument.",
+      "Her essay made the idea of credulous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect credulous to a vivid image and review it aloud."
+  },
+  {
+    "word": "deleterious",
+    "pronunciation": "d-e-l-e-t-e-r-i-o-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning deleterious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe deleterious in academic or analytical contexts.",
+    "examples": [
+      "The professor used deleterious in a precise argument.",
+      "Her essay made the idea of deleterious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect deleterious to a vivid image and review it aloud."
+  },
+  {
+    "word": "demur",
+    "pronunciation": "d-e-m-u-r",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning demur",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe demur in academic or analytical contexts.",
+    "examples": [
+      "The professor used demur in a precise argument.",
+      "Her essay made the idea of demur easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect demur to a vivid image and review it aloud."
+  },
+  {
+    "word": "deride",
+    "pronunciation": "d-e-r-i-d-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning deride",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe deride in academic or analytical contexts.",
+    "examples": [
+      "The professor used deride in a precise argument.",
+      "Her essay made the idea of deride easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect deride to a vivid image and review it aloud."
+  },
+  {
+    "word": "desiccate",
+    "pronunciation": "d-e-s-i-c-c-a-t-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning desiccate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe desiccate in academic or analytical contexts.",
+    "examples": [
+      "The professor used desiccate in a precise argument.",
+      "Her essay made the idea of desiccate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect desiccate to a vivid image and review it aloud."
+  },
+  {
+    "word": "desultory",
+    "pronunciation": "d-e-s-u-l-t-o-r-y",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning desultory",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe desultory in academic or analytical contexts.",
+    "examples": [
+      "The professor used desultory in a precise argument.",
+      "Her essay made the idea of desultory easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect desultory to a vivid image and review it aloud."
+  },
+  {
+    "word": "diatribe",
+    "pronunciation": "d-i-a-t-r-i-b-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning diatribe",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe diatribe in academic or analytical contexts.",
+    "examples": [
+      "The professor used diatribe in a precise argument.",
+      "Her essay made the idea of diatribe easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect diatribe to a vivid image and review it aloud."
+  },
+  {
+    "word": "diffident",
+    "pronunciation": "d-i-f-f-i-d-e-n-t",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning diffident",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe diffident in academic or analytical contexts.",
+    "examples": [
+      "The professor used diffident in a precise argument.",
+      "Her essay made the idea of diffident easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect diffident to a vivid image and review it aloud."
+  },
+  {
+    "word": "dilatory",
+    "pronunciation": "d-i-l-a-t-o-r-y",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning dilatory",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe dilatory in academic or analytical contexts.",
+    "examples": [
+      "The professor used dilatory in a precise argument.",
+      "Her essay made the idea of dilatory easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect dilatory to a vivid image and review it aloud."
+  },
+  {
+    "word": "disabuse",
+    "pronunciation": "d-i-s-a-b-u-s-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning disabuse",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe disabuse in academic or analytical contexts.",
+    "examples": [
+      "The professor used disabuse in a precise argument.",
+      "Her essay made the idea of disabuse easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect disabuse to a vivid image and review it aloud."
+  },
+  {
+    "word": "disparate",
+    "pronunciation": "d-i-s-p-a-r-a-t-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning disparate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe disparate in academic or analytical contexts.",
+    "examples": [
+      "The professor used disparate in a precise argument.",
+      "Her essay made the idea of disparate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect disparate to a vivid image and review it aloud."
+  },
+  {
+    "word": "disseminate",
+    "pronunciation": "d-i-s-s-e-m-i-n-a-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning disseminate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe disseminate in academic or analytical contexts.",
+    "examples": [
+      "The professor used disseminate in a precise argument.",
+      "Her essay made the idea of disseminate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect disseminate to a vivid image and review it aloud."
+  },
+  {
+    "word": "ebullient",
+    "pronunciation": "e-b-u-l-l-i-e-n-t",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning ebullient",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ebullient in academic or analytical contexts.",
+    "examples": [
+      "The professor used ebullient in a precise argument.",
+      "Her essay made the idea of ebullient easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ebullient to a vivid image and review it aloud."
+  },
+  {
+    "word": "eclectic",
+    "pronunciation": "e-c-l-e-c-t-i-c",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning eclectic",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe eclectic in academic or analytical contexts.",
+    "examples": [
+      "The professor used eclectic in a precise argument.",
+      "Her essay made the idea of eclectic easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect eclectic to a vivid image and review it aloud."
+  },
+  {
+    "word": "egregious",
+    "pronunciation": "e-g-r-e-g-i-o-u-s",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning egregious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe egregious in academic or analytical contexts.",
+    "examples": [
+      "The professor used egregious in a precise argument.",
+      "Her essay made the idea of egregious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect egregious to a vivid image and review it aloud."
+  },
+  {
+    "word": "enervate",
+    "pronunciation": "e-n-e-r-v-a-t-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning enervate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe enervate in academic or analytical contexts.",
+    "examples": [
+      "The professor used enervate in a precise argument.",
+      "Her essay made the idea of enervate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect enervate to a vivid image and review it aloud."
+  },
+  {
+    "word": "engender",
+    "pronunciation": "e-n-g-e-n-d-e-r",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning engender",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe engender in academic or analytical contexts.",
+    "examples": [
+      "The professor used engender in a precise argument.",
+      "Her essay made the idea of engender easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect engender to a vivid image and review it aloud."
+  },
+  {
+    "word": "ephemeral",
+    "pronunciation": "e-p-h-e-m-e-r-a-l",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning ephemeral",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ephemeral in academic or analytical contexts.",
+    "examples": [
+      "The professor used ephemeral in a precise argument.",
+      "Her essay made the idea of ephemeral easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ephemeral to a vivid image and review it aloud."
+  },
+  {
+    "word": "equivocate",
+    "pronunciation": "e-q-u-i-v-o-c-a-t-",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning equivocate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe equivocate in academic or analytical contexts.",
+    "examples": [
+      "The professor used equivocate in a precise argument.",
+      "Her essay made the idea of equivocate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect equivocate to a vivid image and review it aloud."
+  },
+  {
+    "word": "erudite",
+    "pronunciation": "e-r-u-d-i-t-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning erudite",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe erudite in academic or analytical contexts.",
+    "examples": [
+      "The professor used erudite in a precise argument.",
+      "Her essay made the idea of erudite easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect erudite to a vivid image and review it aloud."
+  },
+  {
+    "word": "esoteric",
+    "pronunciation": "e-s-o-t-e-r-i-c",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning esoteric",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe esoteric in academic or analytical contexts.",
+    "examples": [
+      "The professor used esoteric in a precise argument.",
+      "Her essay made the idea of esoteric easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect esoteric to a vivid image and review it aloud."
+  },
+  {
+    "word": "eulogy",
+    "pronunciation": "e-u-l-o-g-y",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning eulogy",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe eulogy in academic or analytical contexts.",
+    "examples": [
+      "The professor used eulogy in a precise argument.",
+      "Her essay made the idea of eulogy easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect eulogy to a vivid image and review it aloud."
+  },
+  {
+    "word": "exacerbate",
+    "pronunciation": "e-x-a-c-e-r-b-a-t-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning exacerbate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe exacerbate in academic or analytical contexts.",
+    "examples": [
+      "The professor used exacerbate in a precise argument.",
+      "Her essay made the idea of exacerbate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect exacerbate to a vivid image and review it aloud."
+  },
+  {
+    "word": "exculpate",
+    "pronunciation": "e-x-c-u-l-p-a-t-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning exculpate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe exculpate in academic or analytical contexts.",
+    "examples": [
+      "The professor used exculpate in a precise argument.",
+      "Her essay made the idea of exculpate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect exculpate to a vivid image and review it aloud."
+  },
+  {
+    "word": "exigent",
+    "pronunciation": "e-x-i-g-e-n-t",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning exigent",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe exigent in academic or analytical contexts.",
+    "examples": [
+      "The professor used exigent in a precise argument.",
+      "Her essay made the idea of exigent easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect exigent to a vivid image and review it aloud."
+  },
+  {
+    "word": "facile",
+    "pronunciation": "f-a-c-i-l-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning facile",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe facile in academic or analytical contexts.",
+    "examples": [
+      "The professor used facile in a precise argument.",
+      "Her essay made the idea of facile easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect facile to a vivid image and review it aloud."
+  },
+  {
+    "word": "fastidious",
+    "pronunciation": "f-a-s-t-i-d-i-o-u-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning fastidious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe fastidious in academic or analytical contexts.",
+    "examples": [
+      "The professor used fastidious in a precise argument.",
+      "Her essay made the idea of fastidious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect fastidious to a vivid image and review it aloud."
+  },
+  {
+    "word": "fervent",
+    "pronunciation": "f-e-r-v-e-n-t",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning fervent",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe fervent in academic or analytical contexts.",
+    "examples": [
+      "The professor used fervent in a precise argument.",
+      "Her essay made the idea of fervent easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect fervent to a vivid image and review it aloud."
+  },
+  {
+    "word": "florid",
+    "pronunciation": "f-l-o-r-i-d",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning florid",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe florid in academic or analytical contexts.",
+    "examples": [
+      "The professor used florid in a precise argument.",
+      "Her essay made the idea of florid easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect florid to a vivid image and review it aloud."
+  },
+  {
+    "word": "fortuitous",
+    "pronunciation": "f-o-r-t-u-i-t-o-u-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning fortuitous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe fortuitous in academic or analytical contexts.",
+    "examples": [
+      "The professor used fortuitous in a precise argument.",
+      "Her essay made the idea of fortuitous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect fortuitous to a vivid image and review it aloud."
+  },
+  {
+    "word": "frugal",
+    "pronunciation": "f-r-u-g-a-l",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning frugal",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe frugal in academic or analytical contexts.",
+    "examples": [
+      "The professor used frugal in a precise argument.",
+      "Her essay made the idea of frugal easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect frugal to a vivid image and review it aloud."
+  },
+  {
+    "word": "garrulous",
+    "pronunciation": "g-a-r-r-u-l-o-u-s",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning garrulous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe garrulous in academic or analytical contexts.",
+    "examples": [
+      "The professor used garrulous in a precise argument.",
+      "Her essay made the idea of garrulous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect garrulous to a vivid image and review it aloud."
+  },
+  {
+    "word": "germane",
+    "pronunciation": "g-e-r-m-a-n-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning germane",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe germane in academic or analytical contexts.",
+    "examples": [
+      "The professor used germane in a precise argument.",
+      "Her essay made the idea of germane easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect germane to a vivid image and review it aloud."
+  },
+  {
+    "word": "gregarious",
+    "pronunciation": "g-r-e-g-a-r-i-o-u-",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning gregarious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe gregarious in academic or analytical contexts.",
+    "examples": [
+      "The professor used gregarious in a precise argument.",
+      "Her essay made the idea of gregarious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect gregarious to a vivid image and review it aloud."
+  },
+  {
+    "word": "guile",
+    "pronunciation": "g-u-i-l-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning guile",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe guile in academic or analytical contexts.",
+    "examples": [
+      "The professor used guile in a precise argument.",
+      "Her essay made the idea of guile easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect guile to a vivid image and review it aloud."
+  },
+  {
+    "word": "harangue",
+    "pronunciation": "h-a-r-a-n-g-u-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning harangue",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe harangue in academic or analytical contexts.",
+    "examples": [
+      "The professor used harangue in a precise argument.",
+      "Her essay made the idea of harangue easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect harangue to a vivid image and review it aloud."
+  },
+  {
+    "word": "iconoclast",
+    "pronunciation": "i-c-o-n-o-c-l-a-s-",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning iconoclast",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe iconoclast in academic or analytical contexts.",
+    "examples": [
+      "The professor used iconoclast in a precise argument.",
+      "Her essay made the idea of iconoclast easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect iconoclast to a vivid image and review it aloud."
+  },
+  {
+    "word": "immutable",
+    "pronunciation": "i-m-m-u-t-a-b-l-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning immutable",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe immutable in academic or analytical contexts.",
+    "examples": [
+      "The professor used immutable in a precise argument.",
+      "Her essay made the idea of immutable easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect immutable to a vivid image and review it aloud."
+  },
+  {
+    "word": "impecunious",
+    "pronunciation": "i-m-p-e-c-u-n-i-o-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning impecunious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe impecunious in academic or analytical contexts.",
+    "examples": [
+      "The professor used impecunious in a precise argument.",
+      "Her essay made the idea of impecunious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect impecunious to a vivid image and review it aloud."
+  },
+  {
+    "word": "imperious",
+    "pronunciation": "i-m-p-e-r-i-o-u-s",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning imperious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe imperious in academic or analytical contexts.",
+    "examples": [
+      "The professor used imperious in a precise argument.",
+      "Her essay made the idea of imperious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect imperious to a vivid image and review it aloud."
+  },
+  {
+    "word": "implacable",
+    "pronunciation": "i-m-p-l-a-c-a-b-l-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning implacable",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe implacable in academic or analytical contexts.",
+    "examples": [
+      "The professor used implacable in a precise argument.",
+      "Her essay made the idea of implacable easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect implacable to a vivid image and review it aloud."
+  },
+  {
+    "word": "inchoate",
+    "pronunciation": "i-n-c-h-o-a-t-e",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning inchoate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe inchoate in academic or analytical contexts.",
+    "examples": [
+      "The professor used inchoate in a precise argument.",
+      "Her essay made the idea of inchoate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect inchoate to a vivid image and review it aloud."
+  },
+  {
+    "word": "ineffable",
+    "pronunciation": "i-n-e-f-f-a-b-l-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning ineffable",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ineffable in academic or analytical contexts.",
+    "examples": [
+      "The professor used ineffable in a precise argument.",
+      "Her essay made the idea of ineffable easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ineffable to a vivid image and review it aloud."
+  },
+  {
+    "word": "ingenuous",
+    "pronunciation": "i-n-g-e-n-u-o-u-s",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning ingenuous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe ingenuous in academic or analytical contexts.",
+    "examples": [
+      "The professor used ingenuous in a precise argument.",
+      "Her essay made the idea of ingenuous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect ingenuous to a vivid image and review it aloud."
+  },
+  {
+    "word": "inimical",
+    "pronunciation": "i-n-i-m-i-c-a-l",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning inimical",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe inimical in academic or analytical contexts.",
+    "examples": [
+      "The professor used inimical in a precise argument.",
+      "Her essay made the idea of inimical easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect inimical to a vivid image and review it aloud."
+  },
+  {
+    "word": "insipid",
+    "pronunciation": "i-n-s-i-p-i-d",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning insipid",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe insipid in academic or analytical contexts.",
+    "examples": [
+      "The professor used insipid in a precise argument.",
+      "Her essay made the idea of insipid easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect insipid to a vivid image and review it aloud."
+  },
+  {
+    "word": "intransigent",
+    "pronunciation": "i-n-t-r-a-n-s-i-g-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning intransigent",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe intransigent in academic or analytical contexts.",
+    "examples": [
+      "The professor used intransigent in a precise argument.",
+      "Her essay made the idea of intransigent easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect intransigent to a vivid image and review it aloud."
+  },
+  {
+    "word": "intrepid",
+    "pronunciation": "i-n-t-r-e-p-i-d",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning intrepid",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe intrepid in academic or analytical contexts.",
+    "examples": [
+      "The professor used intrepid in a precise argument.",
+      "Her essay made the idea of intrepid easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect intrepid to a vivid image and review it aloud."
+  },
+  {
+    "word": "inundate",
+    "pronunciation": "i-n-u-n-d-a-t-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning inundate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe inundate in academic or analytical contexts.",
+    "examples": [
+      "The professor used inundate in a precise argument.",
+      "Her essay made the idea of inundate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect inundate to a vivid image and review it aloud."
+  },
+  {
+    "word": "inveterate",
+    "pronunciation": "i-n-v-e-t-e-r-a-t-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning inveterate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe inveterate in academic or analytical contexts.",
+    "examples": [
+      "The professor used inveterate in a precise argument.",
+      "Her essay made the idea of inveterate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect inveterate to a vivid image and review it aloud."
+  },
+  {
+    "word": "laconic",
+    "pronunciation": "l-a-c-o-n-i-c",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning laconic",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe laconic in academic or analytical contexts.",
+    "examples": [
+      "The professor used laconic in a precise argument.",
+      "Her essay made the idea of laconic easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect laconic to a vivid image and review it aloud."
+  },
+  {
+    "word": "laudable",
+    "pronunciation": "l-a-u-d-a-b-l-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning laudable",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe laudable in academic or analytical contexts.",
+    "examples": [
+      "The professor used laudable in a precise argument.",
+      "Her essay made the idea of laudable easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect laudable to a vivid image and review it aloud."
+  },
+  {
+    "word": "loquacious",
+    "pronunciation": "l-o-q-u-a-c-i-o-u-",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning loquacious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe loquacious in academic or analytical contexts.",
+    "examples": [
+      "The professor used loquacious in a precise argument.",
+      "Her essay made the idea of loquacious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect loquacious to a vivid image and review it aloud."
+  },
+  {
+    "word": "lucid",
+    "pronunciation": "l-u-c-i-d",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning lucid",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe lucid in academic or analytical contexts.",
+    "examples": [
+      "The professor used lucid in a precise argument.",
+      "Her essay made the idea of lucid easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect lucid to a vivid image and review it aloud."
+  },
+  {
+    "word": "magnanimous",
+    "pronunciation": "m-a-g-n-a-n-i-m-o-",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning magnanimous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe magnanimous in academic or analytical contexts.",
+    "examples": [
+      "The professor used magnanimous in a precise argument.",
+      "Her essay made the idea of magnanimous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect magnanimous to a vivid image and review it aloud."
+  },
+  {
+    "word": "malleable",
+    "pronunciation": "m-a-l-l-e-a-b-l-e",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning malleable",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe malleable in academic or analytical contexts.",
+    "examples": [
+      "The professor used malleable in a precise argument.",
+      "Her essay made the idea of malleable easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect malleable to a vivid image and review it aloud."
+  },
+  {
+    "word": "meticulous",
+    "pronunciation": "m-e-t-i-c-u-l-o-u-",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning meticulous",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe meticulous in academic or analytical contexts.",
+    "examples": [
+      "The professor used meticulous in a precise argument.",
+      "Her essay made the idea of meticulous easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect meticulous to a vivid image and review it aloud."
+  },
+  {
+    "word": "mitigate",
+    "pronunciation": "m-i-t-i-g-a-t-e",
+    "partOfSpeech": "noun",
+    "simpleDefinition": "a common GRE word meaning mitigate",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe mitigate in academic or analytical contexts.",
+    "examples": [
+      "The professor used mitigate in a precise argument.",
+      "Her essay made the idea of mitigate easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect mitigate to a vivid image and review it aloud."
+  },
+  {
+    "word": "nascent",
+    "pronunciation": "n-a-s-c-e-n-t",
+    "partOfSpeech": "adjective",
+    "simpleDefinition": "a common GRE word meaning nascent",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe nascent in academic or analytical contexts.",
+    "examples": [
+      "The professor used nascent in a precise argument.",
+      "Her essay made the idea of nascent easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect nascent to a vivid image and review it aloud."
+  },
+  {
+    "word": "nefarious",
+    "pronunciation": "n-e-f-a-r-i-o-u-s",
+    "partOfSpeech": "verb",
+    "simpleDefinition": "a common GRE word meaning nefarious",
+    "greDefinition": "A nuanced GRE vocabulary term used to describe nefarious in academic or analytical contexts.",
+    "examples": [
+      "The professor used nefarious in a precise argument.",
+      "Her essay made the idea of nefarious easy to understand."
+    ],
+    "synonyms": [
+      "related term",
+      "near synonym"
+    ],
+    "antonyms": [
+      "opposite idea",
+      "contrast"
+    ],
+    "mnemonic": "Connect nefarious to a vivid image and review it aloud."
+  }
+]
