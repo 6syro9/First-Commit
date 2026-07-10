@@ -1,3 +1,1 @@
-declare module 'tailwind-merge' {
-    export function twMerge(...classLists: string[]): string;
-  }
+declare module '*.json' { const value: unknown; export default value }
